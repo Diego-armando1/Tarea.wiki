@@ -1,8 +1,10 @@
 Este proyecto implementa un método de Integración Numérica utilizando la Regla de Simpson 1/3 (Simple) para obtener una aproximación del valor de integrales definidas en un intervalo $[a, b]$. El código fuente está desarrollado en Scala 3, empleando funciones de orden superior para manejar las expresiones matemáticas.
 Esta función contiene el núcleo del método de Simpson 1/3, aplicando la fórmula sobre un único intervalo.
 <img width="622" height="118" alt="image" src="https://github.com/user-attachments/assets/ad6bcf45-d4b9-4918-af1a-aff37ee3ec78" />
+
 Tipo de Parámetro f: Se utiliza el tipo Double => Double para que la función pueda recibir cualquier expresión matemática como parámetro.
 Variable xMedio: Corresponde al punto medio del intervalo, $\bar{x} = \frac{a+b}{2}$
+
 Función error
 Esta función calcula la precisión del método de Simpson comparando el resultado obtenido con el valor esperado.
 Fórmula Implementada (Error Absoluto):
