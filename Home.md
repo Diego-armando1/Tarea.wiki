@@ -10,4 +10,5 @@ Esta función calcula la precisión del método de Simpson comparando el resulta
 Fórmula Implementada (Error Absoluto):
 El error se calcula como el valor absoluto de la diferencia entre el valor real y la aproximación, garantizando que el resultado sea siempre no negativo.
 <img width="538" height="71" alt="image" src="https://github.com/user-attachments/assets/4a9c0e67-84cb-43b3-960a-3d89bab4c232" />
+
 La implementación de la Regla de Simpson 1/3 en Scala 3, utilizando el enfoque de funciones de orden superior (Double => Double), ha demostrado ser un método altamente eficiente y preciso para la aproximación de integrales definidas.
